@@ -113,16 +113,6 @@ My current direction is to deepen my understanding of ML algorithms from first p
 
 Beyond code, I enjoy logic puzzles, speedcubing, astronomy and football. I previously led the UM6P Rubik's Cube Club and helped organize student engineering and data-science events.
 
-## GitHub activity
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=mohammed-el-baraka&show_icons=true&theme=transparent&hide_border=true&title_color=14B8A6&icon_color=14B8A6" alt="GitHub statistics" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohammed-el-baraka&layout=compact&theme=transparent&hide_border=true&title_color=14B8A6" alt="Most-used repository languages" />
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=mohammed-el-baraka&bg_color=0d1117&color=14b8a6&line=14b8a6&point=ffffff&hide_border=true" alt="GitHub contribution activity" />
-
-</div>
 
 ## Let's connect
 
