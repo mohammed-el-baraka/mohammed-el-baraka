@@ -12,7 +12,6 @@
 
 <p>
   <a href="https://raw.githubusercontent.com/mohammed-el-baraka/mohammed-el-baraka/media/portfolio-launch.mp4"><b>Watch with sound</b></a> · 24s · 1080p60 ·
-  <a href="https://github.com/mohammed-el-baraka/mohammed-el-baraka/blob/media/portfolio-launch.credits.md">Credits</a> ·
   <a href="https://mohammed-el-baraka.netlify.app/">Explore interactive portfolio</a>
 </p>
 
