@@ -1,26 +1,17 @@
 <div align="center">
 
-<h1>Mohammed El Baraka</h1>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:151C18,50:184D38,100:236349&height=190&section=header&text=Mohammed%20El%20Baraka&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Mathematics%20%C3%97%20Intelligence%20%C3%97%20Impact&descAlignY=65&descSize=18" alt="Mohammed El Baraka" />
 
-<p><strong>Industrial Management Engineer · Applied Data Scientist · Founder of EyeSafe</strong></p>
-
-<p>
-  <a href="https://raw.githubusercontent.com/mohammed-el-baraka/mohammed-el-baraka/media/portfolio-launch.mp4">
-    <img src="https://raw.githubusercontent.com/mohammed-el-baraka/mohammed-el-baraka/media/portfolio-launch.gif" alt="Mohammed El Baraka — Portfolio Launch Film. Engineering ideas, real-world impact, four continents, EyeSafe edge vision, RallyIA National First Place, and 36 projects." width="760" />
-  </a>
-</p>
+<a href="https://mohammed-el-baraka.netlify.app/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=236349&center=true&vCenter=true&width=650&lines=Industrial+Management+Engineer;Applied+Data+Science+%26+AI;Founder+of+EyeSafe;From+mathematical+models+to+real+systems" alt="Engineering, AI and entrepreneurship" /></a>
 
 <p>
-  <a href="https://raw.githubusercontent.com/mohammed-el-baraka/mohammed-el-baraka/media/portfolio-launch.mp4"><b>Watch with sound</b></a> · 24s · 1080p60 ·
-  <a href="https://mohammed-el-baraka.netlify.app/">Explore interactive portfolio</a>
-</p>
-
-<p>
-  <a href="https://mohammed-el-baraka.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-mohammed--el--baraka.netlify.app-236349?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://eyesafe.ma/"><img src="https://img.shields.io/badge/EyeSafe-Current_venture-184D38?style=for-the-badge" alt="EyeSafe" /></a>
+  <a href="https://mohammed-el-baraka.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Explore_my_work-236349?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/mohammed-el-baraka-ml/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="mailto:mohammed.elbaraka@emines.um6p.ma"><img src="https://img.shields.io/badge/Email-Get_in_touch-151C18?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://eyesafe.ma/"><img src="https://img.shields.io/badge/EyeSafe-Current_venture-184D38?style=for-the-badge" alt="EyeSafe" /></a>
 </p>
+
+**Engineer · Data Scientist · Builder**
 
 <p>
   <a href="#about-me">About</a> ·
@@ -30,6 +21,10 @@
   <a href="#technical-toolkit">Toolkit</a> ·
   <a href="#lets-connect">Connect</a>
 </p>
+
+<br />
+
+<a href="https://mohammed-el-baraka.netlify.app/"><img src="https://raw.githubusercontent.com/mohammed-el-baraka/mohammed-el-baraka/media/portfolio-launch.gif" alt="Mohammed El Baraka — Portfolio Showcase" width="760" /></a>
 
 </div>
 
