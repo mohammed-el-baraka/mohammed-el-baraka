@@ -24,7 +24,7 @@
 
 <br />
 
-<a href="https://mohammed-el-baraka.netlify.app/"><img src="https://raw.githubusercontent.com/mohammed-el-baraka/mohammed-el-baraka/media/portfolio-launch.gif" alt="Mohammed El Baraka — Portfolio Showcase" width="760" /></a>
+<a href="https://mohammed-el-baraka.netlify.app/"><img src="assets/portfolio-launch.gif" alt="Mohammed El Baraka — Portfolio Showcase" width="760" /></a>
 
 </div>
 
